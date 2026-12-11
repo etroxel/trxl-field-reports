@@ -10,7 +10,7 @@ window.TRXL_EPISODE = {
     concept:
       "Two diagrams side by side. Traditional delivery: design, contractor and owner as three separate dashed circles with clear gaps. Tesla: the same three circles almost fully overlapping in accent tints, one team.",
     elements: [
-      "three separate dashed circles labeled Design, Contractor, Owner, captioned 'Traditional delivery / three separate parties'",
+      "three separate dashed circles labeled Design, Contractor, Owner, captioned 'Traditional delivery / three separate entities'",
       "three overlapping tinted circles labeled D, C, O that breathe slightly toward each other, captioned 'Tesla / one team'",
       "mono caption line: Same industry · different incentives",
     ],
