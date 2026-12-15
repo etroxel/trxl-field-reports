@@ -114,7 +114,9 @@ section.wrap{padding:24px 24px 150px}
 .guest-card{display:block;text-decoration:none;color:inherit;background:var(--night-2);border:1px solid var(--border);border-radius:var(--r);padding:20px;transition:border-color .2s}
 .guest-card:hover{border-color:var(--border-strong)}
 .guest-card:hover .guest-name{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.guest-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.guest-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
+.guest-avatars{display:flex;flex:none}
+.guest-avatars .guest-avatar+.guest-avatar{margin-left:-14px}
 .guest-avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none;
   border:2px solid transparent;background:linear-gradient(var(--night-3),var(--night-3)) padding-box,var(--grad) border-box}
 .guest-ep{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.12em;color:var(--fg-faint);margin-bottom:3px}
@@ -383,7 +385,7 @@ footer .inner{max-width:980px;margin:0 auto;padding:0 24px;display:flex;justify-
       <a class="guest-card" href="https://trxl.co/238" target="_blank" rel="noopener"><div class="guest-top"><img class="guest-avatar" src="assets/trxl-logo.png" alt="TRXL" style="object-fit:contain;padding:9px;background:var(--night-3)"><div><div class="guest-ep">EP 238–248</div><div class="guest-name">The Next AEC Tech Stack</div></div></div><p>A nine-episode series with software leaders and practitioners on data ownership, AI liability, and what comes after BIM.</p></a>
       <a class="guest-card" href="https://trxl.co/237" target="_blank" rel="noopener"><div class="guest-top"><img class="guest-avatar" src="../guests/portraits/phil-read.webp" alt="Phil Read"><div><div class="guest-ep">EP 237</div><div class="guest-name">Phil Read</div></div></div><p>Keeping human judgment in AI-assisted design, and why delegation is the new entry-level skill.</p></a>
       <a class="guest-card" href="https://trxl.co/236" target="_blank" rel="noopener"><div class="guest-top"><img class="guest-avatar" src="../guests/portraits/garrett-reynolds.webp" alt="Garrett Reynolds"><div><div class="guest-ep">EP 236</div><div class="guest-name">Garrett Reynolds</div></div></div><p>The decade-long legal fight to keep building codes free, and what it means for everyone who uses them.</p></a>
-      <a class="guest-card" href="https://trxl.co/235" target="_blank" rel="noopener"><div class="guest-top"><img class="guest-avatar" src="../guests/portraits/marlene-chen.webp" alt="Marlene Chen"><div><div class="guest-ep">EP 235</div><div class="guest-name">Marlene Chen &amp; Blair Payson</div></div></div><p>How a 300-person firm scaled AI adoption by putting culture first.</p></a>
+      <a class="guest-card" href="https://trxl.co/235" target="_blank" rel="noopener"><div class="guest-top"><span class="guest-avatars"><img class="guest-avatar" src="../guests/portraits/marlene-chen.webp" alt="Marlene Chen"><img class="guest-avatar" src="../guests/portraits/blair-payson.webp" alt="Blair Payson"></span><div><div class="guest-ep">EP 235</div><div class="guest-name">Marlene Chen &amp; Blair Payson</div></div></div><p>How a 300-person firm scaled AI adoption by putting culture first.</p></a>
       <a class="guest-card" href="https://trxl.co/234" target="_blank" rel="noopener"><div class="guest-top"><img class="guest-avatar" src="../guests/portraits/havard-vasshaug.webp" alt="Håvard Vasshaug"><div><div class="guest-ep">EP 234</div><div class="guest-name">Håvard Vasshaug</div></div></div><p>Getting cost and schedule data out of Revit and into real-time, structured workflows.</p></a>
     </div>
   </div>
